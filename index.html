@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Qianhui Zhao</title>
+<meta name="claude:search" content="Personal academic website of a linguistics researcher. It opens with a short biography, then explains four strands of research in plain language, each beside a large typographic panel, followed by publications, talks and contact links. Serif headings on pale eucalyptus green. Also called a research homepage or portfolio.">
+<meta name="description" content="Qianhui Zhao, linguist: climate change in the news, Chinese and English compared, and how language models read.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lora:wght@600&family=Noto+Serif+SC:wght@600&family=Source+Sans+3:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light;--bg:#fff;--ink:#213838;--pale:#f6f9f9;--soft:#556a6a;--hot:#e1ebe9;--key:#b4cdc9;--deep:#3f6b67}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 18px/1.55 "Source Sans 3","Noto Sans SC",system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-underline-offset:4px}a:focus-visible{outline:3px solid currentColor;outline-offset:3px}
+h1,h2,h3{font-family:Lora,"Noto Serif SC",Georgia,serif;font-weight:600;margin:0}p,ul,ol,dl,dd{margin:0}
+h1{font-size:clamp(38px,6vw,54px);line-height:1.1}h2{font-size:clamp(28px,4vw,38px);line-height:1.15}h3{font-size:23px;line-height:1.3}
+.band{padding:clamp(40px,6vw,76px) max(5vw,16px)}.in{max-width:1180px;margin:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<style>
+.hero{background:var(--hot);padding-top:0}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-block:12px}nav a{padding-block:10px;text-decoration:none}nav a:hover{text-decoration:underline}
+h1 span{display:inline-block;white-space:nowrap}
+.about{display:grid;gap:24px;padding-top:clamp(28px,5vw,60px)}.about p{max-width:58ch;font-size:20px}.about p+p{margin-top:14px}.about .say{font-size:17px;max-width:36ch;margin-top:16px;color:var(--soft)}.say b{font-weight:600;color:var(--ink)}
+
+@media(min-width:800px){.about{grid-template-columns:1fr 1.25fr;gap:48px}}
+</style>
+<header class="band hero" id="about"><div class="in">
+<nav aria-label="Sections"><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications and talks</a><a href="#off">Off the page</a><a href="#contact">Contact</a></nav>
+<div class="about"><div><h1>Qianhui Zhao <span lang="zh">赵千慧</span></h1><p class="say"><b>Zhào Qiānhuì</b>, roughly “jow chyen-hway”, with “jow” rhyming with “now”.</p></div>
+<div><p>I am an MPhil student in linguistics at the University of Cambridge. I work with large collections of text to study how climate change is reported in the news and how China is described in academic writing.</p>
+<p>I am now testing how well large language models can label texts the way a linguist does, and where they differ from a human reader.</p></div></div>
+</div></header>
+<main>
+<style>
+.strands{display:grid;gap:clamp(36px,5vw,56px);margin-top:32px}.strands article{display:grid;gap:18px}
+.strands p{margin-top:10px;max-width:56ch}.strands h3{font-size:26px}
+.pic{min-height:210px;padding:24px;display:flex;flex-direction:column;justify-content:center;background:var(--hot);font:600 clamp(27px,3.6vw,38px)/1.2 Lora,"Noto Serif SC",Georgia,serif}
+.pic small{font:400 16px/1.4 "Source Sans 3",system-ui,sans-serif;margin-top:12px}
+.pic.b{background:var(--key)}.pic.c{background:var(--deep);color:#fff}
+.yrs{display:grid;grid-template-columns:repeat(19,minmax(0,1fr));gap:3px}.yrs i{height:88px;background:var(--key)}.yrs .d{background:var(--deep)}
+.lead{margin-top:10px;font-size:20px}.now{display:inline-block;background:var(--hot);padding:2px 10px;font-size:16px}.tag{font-size:.84em;display:flex;flex-wrap:wrap;gap:8px 14px}.tag small{display:block;margin-top:4px}.tag u{text-decoration-color:var(--deep);text-decoration-thickness:4px;text-underline-offset:6px}.two{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media(min-width:800px){.strands article{grid-template-columns:1fr 1.15fr;gap:48px;align-items:center}}
+</style>
+<section class="band" id="research"><div class="in"><h2>Research</h2>
+<p class="lead">I work on four connected topics.</p>
+<div class="strands">
+<article><div class="pic"><div class="yrs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i><i class="d"></i></div><small>China Daily, 2006 to 2024. The shade changes with the Paris Agreement.</small></div>
+<div><h3>Climate change in the news</h3><p>How do newspapers talk about climate change, and does the story change over time? I traced nineteen years of climate reporting in China Daily to see which topics and emotions rose and faded, and what shifted around the Paris Agreement.</p></div></article>
+<article><div class="pic b"><div class="tag"><span><u>Governments</u><small>who acts</small></span><span><u>must</u><small>obligation</small></span><span>act.</span></div><small>An example of the labels, not a line from my data.</small></div>
+<div><h3>Language models as annotators</h3><p class="now">In progress</p><p>Linguists label texts by hand, which is slow. Can a large language model help? I test whether models can mark who acts and who is obliged to act in Chinese climate news, and whether they can identify metaphors.</p></div></article>
+<article><div class="pic c"><div class="two"><span>Human</span><span>Model</span></div><small>Same sentence. Same reading?</small></div>
+<div><h3>Language models and human readers</h3><p class="now">In progress</p><p>A label is only useful if we can trust it. I annotate the same passages myself and compare my decisions with the model's: where we agree, where we differ, and what a model misses when the important part is left unsaid. I am also interested in how Chinese and English differ.</p></div></article>
+<article><div class="pic"><span>China is …</span><small>International academic writing, 1998 to 2023</small></div>
+<div><h3>China's image in international academic discourse</h3><p>When researchers around the world write about China, what kind of China appears on the page? I used bibliometrics and N-gram analysis to follow recurring phrases from 1998 to 2023 and see how that image has changed.</p></div></article>
+</div></div></section>
+<style>.pale{background:var(--pale)}.sub{margin-top:36px;font-size:24px}.rows{margin-top:20px;display:grid;gap:26px}.rows div{display:grid;gap:4px 32px}.rows h4{margin:0;font:600 20px/1.35 "Source Sans 3",system-ui,sans-serif}.rows p{color:var(--soft);max-width:66ch}@media(min-width:800px){.rows div{grid-template-columns:200px minmax(0,1fr)}.rows p{grid-column:2}}</style>
+<section class="band pale" id="publications"><div class="in"><h2>Publications and talks</h2>
+<h3 class="sub">Publications</h3><div class="rows">
+<div><span>2026, book review</span><h4><a href="https://doi.org/10.2989/16073614.2026.2650124">Ecolinguistics and Environment in Education: Language, Culture and Textual Analysis</a></h4><p>Wei, R., &amp; Zhao, Q. Southern African Linguistics and Applied Language Studies, 44(4), 981–984.</p></div></div>
+<h3 class="sub">Talks</h3><div class="rows">
+<div><span>June 2025</span><h4>A bibliometric and N-gram study of the diachronic evolution of China's image in international academic discourse (1998–2023)</h4><p>Seventh International Conference on Linguistics and Language Studies.</p></div>
+<div><span>September 2024</span><h4>A transitivity analysis of COP reports in China Daily after China joined the Paris Agreement</h4><p>Zhonglv Cup Academic Forum, China University of Mining and Technology, Beijing.</p></div>
+<div><span>June 2024</span><h4>A corpus-based study of how Chinese and English encode fictive state change events</h4><p>Sixth International Cognitive Semantics Conference, Tianjin.</p></div></div>
+<h3 class="sub">Conferences attended</h3><div class="rows">
+<div><span>November 2026</span><h4>Cambridge Language Sciences Annual Symposium</h4><p>Language and Communication Across Boundaries. University of Cambridge.</p></div>
+<div><span>October 2026</span><h4>Conference on Empirical Methods in Natural Language Processing (EMNLP)</h4><p>Tutorials and workshops on large language models and evaluation.</p></div></div>
+</div></section>
+<style>.off{margin-top:24px;display:grid;gap:4px 32px}.off dt{font-weight:600}.off dd{max-width:62ch;margin-bottom:16px}@media(min-width:800px){.off{grid-template-columns:200px minmax(0,1fr);gap:18px 32px}.off dd{margin:0}}</style>
+<section class="band" id="off"><div class="in"><h2>Off the page</h2><dl class="off">
+<dt>Playing</dt><dd>The guzheng, a Chinese zither with 21 strings and a movable bridge under each one.</dd>
+<dt>Watching</dt><dd>Interstellar, La La Land and Paddington, again and again. I have seen most of the classics, and I am always happy to talk about them.</dd>
+<dt>Listening to</dt><dd>Pop jazz, electronic music, and anything jazzy enough to dance to.</dd>
+<dt>Also</dt><dd>I am a feminist, a keen traveller, and easily distracted by small animals of every kind.</dd>
+</dl></div></section>
+</main>
+<style>.end{background:var(--hot)}.end dl{margin-top:20px;display:grid;grid-template-columns:90px minmax(0,1fr);gap:0 16px}.end dt,.end dd{padding-block:8px}.end dt{font-weight:600}.end a{overflow-wrap:anywhere}</style>
+<footer class="band end" id="contact"><div class="in"><h2>Contact</h2><dl><dt>Email</dt><dd><a href="mailto:qianhui.contact@gmail.com">qianhui.contact@gmail.com</a></dd><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/qianhui-zhao-linguistics">linkedin.com/in/qianhui-zhao-linguistics</a></dd><dt>ORCID</dt><dd><a href="https://orcid.org/0009-0003-1429-6762">orcid.org/0009-0003-1429-6762</a></dd></dl></div></footer>
+</body>
+</html>
